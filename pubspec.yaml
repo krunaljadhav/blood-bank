@@ -1,0 +1,51 @@
+name: emergecare
+description: Emergency healthcare support app
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # 📄 PDF GENERATION
+  pdf: ^3.10.8
+  printing: ^5.14.2
+
+  # 🔥 Firebase
+  firebase_core: ^2.27.2
+  firebase_auth: ^4.16.0
+  cloud_firestore: ^4.15.5
+  firebase_storage: ^11.6.5
+
+  # 📊 CSV DATA
+  csv: ^6.0.0
+
+  # 🗂️ LOCAL STORAGE
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # 🚀 APP ICON GENERATOR
+  flutter_launcher_icons: ^0.13.1
+  flutter_native_splash: ^2.3.11
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/data/blood_banks.csv
+    - assets/images/
+    - assets/fonts/GreatVibes-Regular.ttf
+
+# 🎯 APP ICON CONFIGURATION (Fixed Paths)
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/raktsetu_logo.png" 
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/images/raktsetu_icon.png"
